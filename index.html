@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shravani | Interactive Portfolio</title>
+
+    <!-- CSS Connection -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Floating Background Hearts -->
+    <div class="background-hearts" id="backgroundHearts"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">Shravani ♡</div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Hero Section -->
+    <main class="hero" id="home">
+
+        <!-- Left Introduction -->
+        <section class="intro">
+
+            <p class="small-text">WELCOME TO MY WORLD ♡</p>
+
+            <h1>Hi, I'm Shravani!</h1>
+
+            <h2>B.Tech | Artificial Intelligence & Machine Learning</h2>
+
+            <p class="description">
+                Dreaming big, learning every day
+                and creating something beautiful.
+            </p>
+
+            <p class="cursor-hint">
+                Move your cursor to interact with me!
+            </p>
+
+            <button id="exploreButton">
+                Let's Explore My World ♡
+            </button>
+
+            <p id="exploreMessage"></p>
+
+        </section>
+
+        <!-- Animated Character -->
+        <section class="character-container">
+
+          <video id="portfolioCharacter" autoplay muted loop playsinline preload="auto">
+    <source src="assets/portfolio-character.webm" type="video/webm">
+    <source src="assets/shravani.webm" type="video/mp4">
+</video> 
+        </section>
+
+        <!-- Right Side Message -->
+        <section class="message">
+            <p>Big dreams ♡</p>
+            <p>Soft heart</p>
+            <p>Creative mind</p>
+            <p>Never give up!</p>
+        </section>
+
+    </main>
+
+    <!-- About Me Section -->
+    <section class="about-section reveal" id="about">
+
+        <p class="small-text">GET TO KNOW ME ♡</p>
+
+        <h1>A Little About Me</h1>
+
+        <p>
+            Hello! I'm Shravani, a B.Tech student
+            specializing in Artificial Intelligence
+            and Machine Learning.
+        </p>
+
+        <p>
+            I love exploring technology, building
+            creative projects, dancing and learning
+            something new every day.
+        </p>
+
+        <div class="my-interests">
+            <span>♡ Artificial Intelligence</span>
+            <span>♡ Web Development</span>
+            <span>♡ Dancing</span>
+            <span>♡ Creativity</span>
+        </div>
+
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills-section reveal" id="skills">
+
+        <p class="small-text">WHAT I KNOW ♡</p>
+
+        <h1>My Skills</h1>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <h2>🐍 Python</h2>
+                <p>Programming</p>
+            </div>
+
+            <div class="skill-card">
+                <h2>☕ Java</h2>
+                <p>Programming</p>
+            </div>
+
+            <div class="skill-card">
+                <h2>🤖 AI & ML</h2>
+                <p>Technology</p>
+            </div>
+
+            <div class="skill-card">
+                <h2>🎨 HTML & CSS</h2>
+                <p>Web Development</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects-section reveal" id="projects">
+
+        <p class="small-text">MY CREATIVE WORK ♡</p>
+
+        <h1>My Projects</h1>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <div class="project-icon">🛍️</div>
+
+                <h2>TrustCart AI</h2>
+
+                <p>
+                    A Python-based project that classifies
+                    product ratings into different categories.
+                </p>
+
+                <span>Python</span>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">💗</div>
+
+                <h2>Interactive Portfolio</h2>
+
+                <p>
+                    My personal portfolio featuring animations,
+                    cursor interactions and a cute character.
+                </p>
+
+                <span>HTML · CSS · JavaScript</span>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">💃</div>
+
+                <h2>HEART BEAT Dance Studio</h2>
+
+                <p>
+                    A dance studio website designed to showcase
+                    dance styles, classes and registration details.
+                </p>
+
+                <span>HTML · CSS · JavaScript</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section reveal" id="contact">
+
+        <p class="small-text">LET'S CONNECT ♡</p>
+
+        <h1>Get In Touch</h1>
+
+        <p>
+            Have an opportunity, project idea or just want
+            to say hello? I'd love to hear from you!
+        </p>
+
+        <div class="contact-links">
+
+            <a href="mailto:dhanwadashravani@gmail.com">
+                📧 Email Me
+            </a>
+
+            <a href="https://www.linkedin.com/" target="_blank">
+                💼 LinkedIn
+            </a>
+
+            <a href="https://github.com/" target="_blank">
+                💻 GitHub
+            </a>
+
+        </div>
+
+        <p class="contact-footer">
+            Made with ♡ by Shravani
+        </p>
+
+    </section>
+
+    <!-- Welcome Popup -->
+    <div class="welcome-popup" id="welcomePopup">
+        <h2>♡ Hey there! ♡</h2>
+        <p>Welcome to Shravani's World! ✨</p>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" title="Back to top">↑</button>
+    <!-- Custom Heart Cursor -->
+   <div id="heartCursor">♡</div>
+
+    <!-- JavaScript Connection -->
+    <script src="script.js"></script>
+
+</body>
+</html>
